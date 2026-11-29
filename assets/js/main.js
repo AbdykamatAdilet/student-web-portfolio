@@ -73,9 +73,21 @@
     document.documentElement.lang = lang;
     document.title = t('titles.' + page);
 
+    var metaDescription = document.querySelector('meta[name="description"]');
+    if (metaDescription) {
+      metaDescription.setAttribute('content', t('descriptions.' + page));
+    }
+
     var select = document.getElementById('lang-select');
     if (select) {
       select.value = lang;
+    }
+  }
+
+  function hideTranslationError() {
+    var banner = document.getElementById('i18n-error-banner');
+    if (banner) {
+      banner.remove();
     }
   }
 
@@ -87,33 +99,47 @@
     banner.className = 'i18n-error-banner';
     banner.id = 'i18n-error-banner';
     banner.setAttribute('role', 'alert');
-    banner.textContent =
-      'Translations could not be loaded. Please open this site through a web server '
-      + '(for example: python -m http.server 8080) or reload the page. — '
-      + 'Аудармалар жүктелмеді. Сайтты веб-сервер арқылы ашыңыз '
-      + '(мысалы: python -m http.server 8080) немесе бетті қайта жүктегіңіз. — '
-      + 'Не удалось загрузить переводы. Откройте сайт через веб-сервер '
-      + '(например: python -m http.server 8080) или перезагрузите страницу.';
+    var messages = [
+      ['kk', 'Аудармалар жүктелмеді. Сайтты веб-сервер арқылы ашыңыз (мысалы: python -m http.server 8080) немесе бетті қайта жүктегіңіз.'],
+      ['en', 'Translations could not be loaded. Please open this site through a web server (for example: python -m http.server 8080) or reload the page.'],
+      ['ru', 'Не удалось загрузить переводы. Откройте сайт через веб-сервер (например: python -m http.server 8080) или перезагрузите страницу.']
+    ];
+    for (var i = 0; i < messages.length; i++) {
+      var p = document.createElement('p');
+      p.lang = messages[i][0];
+      p.textContent = messages[i][1];
+      banner.appendChild(p);
+    }
     document.body.insertBefore(banner, document.body.firstChild);
   }
+
+  var langRequestId = 0;
 
   function setLang(requestedLang) {
     if (SUPPORTED_LANGS.indexOf(requestedLang) === -1) {
       return;
     }
+    var requestId = ++langRequestId;
     loadDict(requestedLang)
       .then(function (data) {
+        if (requestId !== langRequestId) {
+          return; /* a newer language request replaced this one */
+        }
         dict = data;
         lang = requestedLang;
         saveLang(lang);
+        hideTranslationError();
         applyTranslations();
       })
       .catch(function () {
-        if (!dict) {
-          showTranslationError();
+        if (requestId !== langRequestId) {
+          return;
         }
-        /* Keep the previous dictionary; restore the select to the active language. */
-        applyTranslations();
+        if (!dict) {
+          showTranslationError(); /* keep the built-in English text */
+          return;
+        }
+        applyTranslations(); /* keep the previous language, reset the selector */
       });
   }
 
