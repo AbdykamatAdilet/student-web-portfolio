@@ -119,12 +119,15 @@
   "contact": {
     "eyebrow": "Contact",
     "title": "Let's get in touch",
-    "intro": "The easiest way to reach me is by email. Copy my address below and write anytime.",
+    "intro": "The easiest way to reach me is by email. Copy my address below and write whenever you like.",
     "emailTitle": "Email",
     "copyButton": "Copy email",
     "copied": "Email copied!",
     "copyFailed": "Could not copy — select the address below.",
     "fallbackHint": "If copying doesn't work, select the address here:",
-    "fallbackLabel": "Email address"
+    "fallbackLabel": "Email address",
+    "privacyTitle": "Privacy statement",
+    "privacyText1": "This site shows only information I chose to publish: my name, education, sports and projects. It does not show my phone number, home address, grades or documents.",
+    "privacyText2": "The site has no forms or accounts, and its own code uses no analytics or cookies. Your language choice is saved only in your browser. If you email me, I use your message only to reply. The hosting provider (InfinityFree) may process technical data such as IP addresses."
   }
 }
