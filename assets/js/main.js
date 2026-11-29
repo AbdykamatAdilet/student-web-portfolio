@@ -7,7 +7,6 @@
   var SUPPORTED_LANGS = ['kk', 'en', 'ru'];
   var DEFAULT_LANG = 'en';
   var STORAGE_KEY = 'portfolio-lang';
-  var EMAIL = 'adilet.kbtu.portfolio@gmail.com';
 
   var dict = null;
   var lang = DEFAULT_LANG;
@@ -221,22 +220,28 @@
     }, 4000);
   }
 
+  function getEmail() {
+    var field = document.getElementById('email-fallback');
+    return field ? field.value : '';
+  }
+
   function copyEmail() {
+    var email = getEmail();
     var finish = function (ok) {
       showCopyStatus(ok ? t('contact.copied') : t('contact.copyFailed'));
     };
 
     if (navigator.clipboard && window.isSecureContext) {
       navigator.clipboard
-        .writeText(EMAIL)
+        .writeText(email)
         .then(function () {
           finish(true);
         })
         .catch(function () {
-          finish(fallbackCopy(EMAIL));
+          finish(fallbackCopy(email));
         });
     } else {
-      finish(fallbackCopy(EMAIL));
+      finish(fallbackCopy(email));
     }
   }
 
