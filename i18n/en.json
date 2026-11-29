@@ -7,6 +7,14 @@
     "about": "About me — Adilet Abdykamat",
     "contact": "Contact — Adilet Abdykamat"
   },
+  "descriptions": {
+    "home": "Personal portfolio of Adilet Abdykamat, KBTU student.",
+    "education": "Education of Adilet Abdykamat: KBTU, school and selected subjects.",
+    "sports": "Sports of Adilet Abdykamat: running and cycling results.",
+    "projects": "Web projects by Adilet Abdykamat: a cafe website and a food-ordering service.",
+    "about": "About Adilet Abdykamat: achievements and interests.",
+    "contact": "Contact Adilet Abdykamat by email."
+  },
   "nav": {
     "home": "Home",
     "education": "Education",
@@ -51,18 +59,36 @@
     "programValue": "Computer Engineering and Software",
     "yearLabel": "Year",
     "yearValue": "3rd-year student",
+    "schoolLabel": "School",
+    "schoolValue": "Gymnasium School No. 6",
     "focusLabel": "Focus",
-    "focusValue": "Deepening my knowledge of software engineering"
+    "focusValue": "Deepening my knowledge of software engineering",
+    "subjectsTitle": "Selected subjects",
+    "subj1Title": "Object-Oriented Programming and Design",
+    "subj1Text": "Classes, objects, inheritance and design principles.",
+    "subj2Title": "Web Development",
+    "subj2Text": "Building websites and web applications.",
+    "subj3Title": "Algorithms and Data Structures",
+    "subj3Text": "Core data structures, algorithms and their complexity.",
+    "subj4Title": "Linear Algebra",
+    "subj4Text": "Vectors, matrices and systems of linear equations.",
+    "subj5Title": "Calculus 1–2",
+    "subj5Text": "Limits, derivatives and integrals.",
+    "subj6Title": "Discrete Structures",
+    "subj6Text": "Logic, sets, graphs and combinatorics."
   },
   "sports": {
     "eyebrow": "Sports",
     "title": "Energy outside the classroom",
     "intro": "Sport is part of my routine: it keeps the energy and discipline that also help me in my studies.",
+    "resultsTitle": "Results, 2025–2026",
+    "resultBike": "In June I rode 100 km by bike in 6 hours.",
+    "resultRun": "I ran half marathons in July and November; my best time is 2 h 12 min.",
     "galleryTitle": "Moments",
-    "photoTitle1": "Training",
-    "photoTitle2": "Competitions",
-    "photoAlt1": "Screenshot of a running activity from a sports app",
-    "photoAlt2": "Screenshot of a bike ride from a sports app"
+    "photoTitle1": "Running",
+    "photoTitle2": "Cycling",
+    "photoAlt1": "Screenshot of a running workout from a sports app",
+    "photoAlt2": "Screenshot of a cycling workout from a sports app"
   },
   "projects": {
     "eyebrow": "Projects",
@@ -70,14 +96,11 @@
     "intro": "A selection of web projects I've worked on while studying at KBTU.",
     "listTitle": "Project list",
     "cafeTitle": "Cafe website",
-    "cafeText": "A website for a cafe: menu, atmosphere and contact information.",
+    "cafeText": "A cafe website that I built.",
     "foodTitle": "Food-ordering service",
-    "foodText": "A service for ordering food online, from browsing dishes to placing an order.",
-    "moreTitle": "Next projects",
-    "moreText": "I'm continuing to build and learn — new projects will appear here.",
+    "foodText": "A food-ordering web service that I built.",
     "cafeImageAlt": "Screenshot of the cafe website I built",
-    "foodImageAlt": "Screenshot of the food-ordering service I built",
-    "moreImageAlt": "Future projects image placeholder"
+    "foodImageAlt": "Screenshot of the food-ordering service I built"
   },
   "about": {
     "eyebrow": "About me",
@@ -90,16 +113,17 @@
     "cardBuildText": "Websites, including a cafe site and a food-ordering service.",
     "cardSportTitle": "Staying active",
     "cardSportText": "Sport keeps my energy and discipline high.",
-    "photoAlt": "Photo of Adilet Abdykamat"
+    "cardAchTitle": "Achievements",
+    "cardAchText": "At school, I won 1st place in a city-level cartography olympiad. The tasks involved identifying flags and locating countries on the map."
   },
   "contact": {
     "eyebrow": "Contact",
     "title": "Let's get in touch",
-    "intro": "The easiest way to reach me is by email. Copy my address below and write whenever you like.",
+    "intro": "The easiest way to reach me is by email. Copy my address below and write anytime.",
     "emailTitle": "Email",
     "copyButton": "Copy email",
     "copied": "Email copied!",
-    "copyFailed": "Copying failed — please select the address below.",
+    "copyFailed": "Could not copy — select the address below.",
     "fallbackHint": "If copying doesn't work, select the address here:",
     "fallbackLabel": "Email address"
   }
