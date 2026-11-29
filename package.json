@@ -1,0 +1,9 @@
+{
+  "name": "adilet-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Static personal portfolio — plain HTML, CSS and JavaScript, no build step.",
+  "scripts": {
+    "serve": "python -m http.server 8080"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "titles": {
+    "home": "Adilet Abdykamat — Home",
+    "education": "Education — Adilet Abdykamat",
+    "sports": "Sports — Adilet Abdykamat",
+    "projects": "Projects — Adilet Abdykamat",
+    "about": "About me — Adilet Abdykamat",
+    "contact": "Contact — Adilet Abdykamat"
+  },
+  "nav": {
+    "home": "Home",
+    "education": "Education",
+    "sports": "Sports",
+    "projects": "Projects",
+    "about": "About me",
+    "contact": "Contact"
+  },
+  "common": {
+    "skipToContent": "Skip to content",
+    "languageLabel": "Language",
+    "menu": "Menu",
+    "menuOpen": "Open menu",
+    "imagePlaceholder": "Image placeholder",
+    "readMore": "Read more",
+    "footerLine": "Adilet Abdykamat — personal portfolio",
+    "footerNote": "Built with plain HTML, CSS and JavaScript"
+  },
+  "home": {
+    "eyebrow": "KBTU student · Computer Engineering and Software",
+    "greeting": "Hi, I'm Adilet Abdykamat.",
+    "intro": "I'm a 3rd-year student at KBTU studying Computer Engineering and Software. I build websites, including a cafe site and a food-ordering service, and I am deepening my knowledge of software engineering.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Contact me",
+    "portraitAlt": "Portrait of Adilet Abdykamat",
+    "quickTitle": "What you'll find here",
+    "cardEducationTitle": "Education",
+    "cardEducationText": "My studies at KBTU and the direction I'm following.",
+    "cardSportsTitle": "Sports",
+    "cardSportsText": "How I keep an active balance alongside my studies.",
+    "cardProjectsTitle": "Projects",
+    "cardProjectsText": "Websites I've built, from a cafe site to a food-ordering service."
+  },
+  "education": {
+    "eyebrow": "Education",
+    "title": "Studying Computer Engineering and Software",
+    "intro": "I'm a 3rd-year student at KBTU studying Computer Engineering and Software. My focus is software engineering: understanding how reliable systems are designed and built.",
+    "detailsTitle": "Details",
+    "universityLabel": "University",
+    "universityValue": "KBTU — Kazakh-British Technical University",
+    "programLabel": "Program",
+    "programValue": "Computer Engineering and Software",
+    "yearLabel": "Year",
+    "yearValue": "3rd-year student",
+    "focusLabel": "Focus",
+    "focusValue": "Deepening my knowledge of software engineering"
+  },
+  "sports": {
+    "eyebrow": "Sports",
+    "title": "Energy outside the classroom",
+    "intro": "Sport is part of my routine: it keeps the energy and discipline that also help me in my studies.",
+    "galleryTitle": "Moments",
+    "photoTitle1": "Training",
+    "photoTitle2": "Competitions",
+    "photoAlt1": "Screenshot of a running activity from a sports app",
+    "photoAlt2": "Screenshot of a bike ride from a sports app"
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Websites I've built",
+    "intro": "A selection of web projects I've worked on while studying at KBTU.",
+    "listTitle": "Project list",
+    "cafeTitle": "Cafe website",
+    "cafeText": "A website for a cafe: menu, atmosphere and contact information.",
+    "foodTitle": "Food-ordering service",
+    "foodText": "A service for ordering food online, from browsing dishes to placing an order.",
+    "moreTitle": "Next projects",
+    "moreText": "I'm continuing to build and learn — new projects will appear here.",
+    "cafeImageAlt": "Screenshot of the cafe website I built",
+    "foodImageAlt": "Screenshot of the food-ordering service I built",
+    "moreImageAlt": "Future projects image placeholder"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "A few words about me",
+    "intro": "I'm Adilet Abdykamat, a 3rd-year KBTU student studying Computer Engineering and Software. I enjoy building for the web and I'm deepening my knowledge of software engineering.",
+    "sideTitle": "Beyond the code",
+    "cardStudyTitle": "Studying",
+    "cardStudyText": "Computer Engineering and Software at KBTU, 3rd year.",
+    "cardBuildTitle": "Building",
+    "cardBuildText": "Websites, including a cafe site and a food-ordering service.",
+    "cardSportTitle": "Staying active",
+    "cardSportText": "Sport keeps my energy and discipline high.",
+    "photoAlt": "Photo of Adilet Abdykamat"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's get in touch",
+    "intro": "The easiest way to reach me is by email. Copy my address below and write whenever you like.",
+    "emailTitle": "Email",
+    "copyButton": "Copy email",
+    "copied": "Email copied!",
+    "copyFailed": "Copying failed — please select the address below.",
+    "fallbackHint": "If copying doesn't work, select the address here:",
+    "fallbackLabel": "Email address"
+  }
+}
