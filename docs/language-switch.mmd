@@ -1,0 +1,19 @@
+sequenceDiagram
+    actor V as Visitor
+    participant P as Page (HTML)
+    participant L as LanguageSwitcher (JS)
+    participant S as Browser storage
+    participant T as Translation files (kk / en / ru)
+    V->>P: Opens any page
+    P->>L: init()
+    L->>S: read saved language
+    S-->>L: language code or none
+    L->>T: load dictionary for language
+    T-->>L: texts and metadata
+    L->>P: apply texts, set lang attribute, title, description
+    V->>L: chooses another language
+    L->>S: save language code
+    L->>T: load new dictionary
+    T-->>L: texts and metadata
+    L->>P: re-render the same page
+    P-->>V: same page in new language
