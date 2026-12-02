@@ -1,0 +1,29 @@
+classDiagram
+    class Page {
+        +title
+        +lang
+        +render()
+    }
+    class LanguageSwitcher {
+        +init()
+        +setLanguage(code)
+        +getSavedLanguage()
+    }
+    class Translator {
+        +load(code)
+        +applyTexts(dictionary)
+        +updateMetadata(code)
+    }
+    class ClipboardButton {
+        +copyEmail()
+        +showConfirmation()
+        +showFallback()
+    }
+    class Navigation {
+        +links
+        +highlightCurrent()
+    }
+    Page --> LanguageSwitcher
+    Page --> Navigation
+    Page --> ClipboardButton
+    LanguageSwitcher --> Translator
